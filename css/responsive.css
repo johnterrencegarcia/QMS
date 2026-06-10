@@ -1,0 +1,126 @@
+/* ─── Responsive ─── */
+
+@media (max-width: 900px) {
+  .features-grid,
+  .steps-grid,
+  .roles-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .stats-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat:not(:last-child)::after {
+    display: none;
+  }
+
+  .step-card::after {
+    display: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .stats-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .cta-banner {
+    padding: 48px 24px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .ticker {
+    animation: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 16px;
+    height: 64px;
+  }
+
+  .nav-links.open {
+    top: 64px;
+    padding: 16px;
+  }
+
+  .hero {
+    padding: 100px 16px 60px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero-sub {
+    font-size: 0.95rem;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .stats-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .step-card {
+    padding: 28px 20px;
+  }
+
+  .role-card {
+    padding: 32px 24px;
+  }
+
+  .cta-banner {
+    padding: 40px 16px;
+  }
+
+  .cta-title {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    font-size: 0.85rem;
+  }
+}
